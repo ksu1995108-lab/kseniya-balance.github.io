@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>День 1: Чистка = Зарядка! 💫</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink: #ff6b9d;
+            --yellow: #ffd166;
+            --orange: #ff9e6d;
+            --green: #06d6a0;
+            --light-bg: #fdf7f2;
+            --text: #333333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--yellow) 0%, var(--orange) 100%);
+            color: var(--text);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+            padding: 24px;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .tracker-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 32px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin: 24px 0 16px;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title span {
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            background: var(--yellow);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: bold;
+            color: var(--text);
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            gap: 12px;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            width: 22px;
+            height: 22px;
+            margin-top: 2px;
+            accent-color: var(--pink);
+        }
+
+        .checklist-item label {
+            flex: 1;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .number-input {
+            width: 70px;
+            padding: 6px 10px;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            font-size: 1rem;
+            text-align: center;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .number-input:focus {
+            border-color: var(--pink);
+        }
+
+        .instructions {
+            background: rgba(255,255,255,0.7);
+            padding: 18px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .instructions h3 {
+            margin-bottom: 10px;
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background: var(--green);
+            color: white;
+            border: none;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.2s;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #05c390;
+            transform: translateY(-2px);
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.2rem;
+            }
+
+            .number-input {
+                width: 60px;
+                padding: 5px 8px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧹 День 1: Чистка = Зарядка!</h1>
+            <p>Освободи место — и энергия придет сама. Просто поиграй в «охоту за мусором»!</p>
+        </div>
+
+        <div class="instructions">
+            <h3>✨ Как играть:</h3>
+            <p>Выбери 2–5 пунктов, которые «цепляют» тебя. Потрать 20–30 минут, чтобы очистить пространство — физическое, цифровое или ментальное. Потом зачеркни, посчитай и почувствуй лёгкость!</p>
+        </div>
+
+        <div class="tracker-card">
+            <div class="section-title"><span>1</span> Физическое пространство</div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item1">
+                <label for="item1">Выкинула/отдала <input type="number" class="number-input" min="0" value="0"> вещей (одежда, косметика, «на всякий случай»)</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item2">
+                <label for="item2">Очистила <input type="number" class="number-input" min="0" value="0"> поверхностей (стол, полка, подоконник)</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item3">
+                <label for="item3">Избавилась от <input type="number" class="number-input" min="0" value="0"> просроченных/ненужных продуктов</label>
+            </div>
+
+            <div class="section-title"><span>2</span> Цифровое пространство</div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item4">
+                <label for="item4">Удалила <input type="number" class="number-input" min="0" value="0"> фото</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item5">
+                <label for="item5">Удалила <input type="number" class="number-input" min="0" value="0"> видео</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item6">
+                <label for="item6">Почистила переписки: <input type="number" class="number-input" min="0" value="0"> чатов/диалогов</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item7">
+                <label for="item7">Удалила <input type="number" class="number-input" min="0" value="0"> ненужных сообщений</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item8">
+                <label for="item8">Удалила/архивировала <input type="number" class="number-input" min="0" value="0"> контактов</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item9">
+                <label for="item9">Отписалась от <input type="number" class="number-input" min="0" value="0"> рассылок / каналов / групп</label>
+            </div>
+
+            <div class="section-title"><span>3</span> Ментальное пространство</div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item10">
+                <label for="item10">Отменила <input type="number" class="number-input" min="0" value="0"> встреч / дел, которые «тянут вниз»</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item11">
+                <label for="item11">Отпустила <input type="number" class="number-input" min="0" value="0"> обещаний себе, которые больше не актуальны</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="item12">
+                <label for="item12">Сказала «нет» <input type="number" class="number-input" min="0" value="0"> просьбам, которые истощают</label>
+            </div>
+        </div>
+
+        <button class="btn">ГОТОВО! Я освободила пространство 💨</button>
+
+        <p class="footer-note">Не нужно делать всё! Просто выбери то, что зовёт тебя сегодня ❤️</p>
+    </div>
+
+    <script>
+        // Optional: Add a simple celebration effect when clicking the button
+        document.querySelector('.btn').addEventListener('click', () => {
+            alert('Ура! Ты сделала шаг к лёгкости 🌸\nНе забудь поделиться своим результатом в Telegram!');
+        });
+    </script>
+</body>
+</html>
+
